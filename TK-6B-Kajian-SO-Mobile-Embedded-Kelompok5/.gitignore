@@ -1,0 +1,16 @@
+# Jangan unggah rahasia atau data runtime
+.env
+.env.*
+!.env.example
+*.db
+*.sqlite
+*.sqlite3
+*.log
+*.zip
+*.7z
+*.iso
+*.vdi
+*.vbox
+*.vbox-prev
+.DS_Store
+Thumbs.db
